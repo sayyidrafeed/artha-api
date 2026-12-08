@@ -24,7 +24,7 @@ graph TB
     end
     
     subgraph "API Layer - Modular Monolith"
-        HONO[Hono 4.11.7<br/>Cloudflare Workers]
+        HONO[Hono 5.0.0<br/>Cloudflare Workers]
         
         subgraph "Auth Module"
             BA[Better Auth 1.4.18]
@@ -63,7 +63,7 @@ graph TB
 | Build Tool | Vite | 6.x |
 | State Management | TanStack Query | 5.90.20 |
 | Validation | Zod | 4.3.6 |
-| Backend Framework | Hono | 4.11.7 |
+| Backend Framework | Hono | 5.0.0 |
 | Deployment Runtime | Cloudflare Workers | - |
 | Authentication | Better Auth | 1.4.18 |
 | Database | Neon PostgreSQL | 18 |

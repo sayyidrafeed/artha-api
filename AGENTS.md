@@ -8,7 +8,7 @@
 
 **Repository**: artha-api  
 **Project Type**: Personal Expense Tracking Application  
-**Framework**: Hono 4.11.7 on Cloudflare Workers  
+**Framework**: Hono 5.0.0 on Cloudflare Workers  
 **Runtime**: Bun (development and production)  
 **Authentication**: Better Auth 1.4.18 (owner-only)  
 **Database**: Neon PostgreSQL with Drizzle ORM 0.45.1
