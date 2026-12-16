@@ -10,8 +10,8 @@
 **Project Type**: Personal Expense Tracking Application  
 **Framework**: Hono 5.0.0 on Cloudflare Workers  
 **Runtime**: Bun (development and production)  
-**Authentication**: Better Auth 1.4.18 (owner-only)  
-**Database**: Neon PostgreSQL with Drizzle ORM 0.45.1
+**Authentication**: Better Auth 1.7.30 (owner-only)  
+**Database**: Neon PostgreSQL with Drizzle ORM 0.45.4
 **Development Style**: TDD (Test-Driven Development) with code harness tests
 
 ## Critical Constraints
