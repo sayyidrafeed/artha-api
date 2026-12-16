@@ -15,7 +15,6 @@
       "@/*": ["./src/*"]
     },
     "types": ["bun-types", "@cloudflare/workers-types"],
-    "typeRoots": ["./node_modules/@types", "./types"],
     "verbatimModuleSyntax": true,
     "isolatedModules": true,
     "erasableSyntaxOnly": true,
